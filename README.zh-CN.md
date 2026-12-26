@@ -6,8 +6,6 @@
 
 ## MHWilds 模组
 
-用于正式版。
-
 | 模组 | 功能 | 状态 |
 | --- | --- | --- |
 | [<img src="RareEndemicLife/images/cover.jpg" width="240" alt="稀有环境生物"><br>**稀有环境生物 Rare Endemic Life**](RareEndemicLife/README.zh-CN.md) | 稀有环境生物和大型鱼必定出现，地图也会在环境生物可能出现的每个地点显示图示。 | [v1.6.1](https://github.com/KrisCris/mhwilds-mods/releases/tag/RareEndemicLife-v1.6.1) |
@@ -26,17 +24,14 @@
 ## 需要
 
 - Steam 上的《怪物猎人 荒野》；OBT 模组需要它的 "Ascendance" 测试版。
-- [REFramework](https://github.com/praydog/REFramework)。已在 v1.5.9.1 上测试（正式版 build 737，测试版 build 725）。
+- [REFramework](https://github.com/praydog/REFramework)。已在 v1.5.9.1 上测试（build 737，OBT 模组为 build 725）。
 
 每个模组的设置都在 REFramework 菜单（默认按 **Insert**）→ **Script Generated UI** 里。
 
 ## 下载和安装
 
-在 [Releases](https://github.com/KrisCris/mhwilds-mods/releases) 下载压缩包，把其中的 `reframework` 文件夹复制到游戏目录：
-
-- 正式版：`...\steamapps\common\MonsterHunterWilds`
-- 测试版：`...\steamapps\common\MonsterHunterWildsBetatest`
-
+在 [Releases](https://github.com/KrisCris/mhwilds-mods/releases) 下载压缩包，把其中的 `reframework` 文件夹复制到游戏目录
+（`...\steamapps\common\MonsterHunterWilds`，OBT 模组为 `...\steamapps\common\MonsterHunterWildsBetatest`）。
 存档导入的压缩包里还带有它的辅助插件。
 
 ## 许可证

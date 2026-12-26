@@ -7,8 +7,6 @@ own folder and works on its own.
 
 ## MHWilds Mods
 
-For the full game.
-
 | Mod | What it does | Status |
 | --- | --- | --- |
 | [<img src="RareEndemicLife/images/cover.jpg" width="240" alt="Rare Endemic Life"><br>**Rare Endemic Life**](RareEndemicLife) | Rare endemic life and the big fish always appear, and the map shows an icon at every place where endemic life can be. | [v1.6.1](https://github.com/KrisCris/mhwilds-mods/releases/tag/RareEndemicLife-v1.6.1) |
@@ -27,20 +25,17 @@ For the "Ascendance" open beta.
 ## Requirements
 
 - Monster Hunter Wilds on Steam, or its "Ascendance" beta for the OBT mods.
-- [REFramework](https://github.com/praydog/REFramework). Tested with v1.5.9.1 (build 737 in the full
-  game, build 725 in the beta).
+- [REFramework](https://github.com/praydog/REFramework). Tested with v1.5.9.1 (build 737, the OBT mods
+  with build 725).
 
 Each mod's settings are in the REFramework menu (**Insert** by default) → **Script Generated UI**.
 
 ## Download and install
 
 Download a zip from [Releases](https://github.com/KrisCris/mhwilds-mods/releases) and copy its
-`reframework` folder into the game folder:
-
-- Full game: `...\steamapps\common\MonsterHunterWilds`
-- Beta: `...\steamapps\common\MonsterHunterWildsBetatest`
-
-The Save Importer's zip also holds its helper plugin.
+`reframework` folder into the game folder (`...\steamapps\common\MonsterHunterWilds`, for the OBT mods
+`...\steamapps\common\MonsterHunterWildsBetatest`). The Save Importer's zip also holds its helper
+plugin.
 
 ## License
 
