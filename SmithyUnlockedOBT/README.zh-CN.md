@@ -7,7 +7,7 @@
 这是一个用于《怪物猎人 荒野》"Ascendance" 公开测试版（OBT）的 REFramework Lua 模组。测试版关闭了加工屋：
 工匠只会说还没准备好。本模组在这句台词之后打开工匠菜单，并修好测试版里妨碍生产装备的问题。
 
-**下载：** [SmithyUnlockedOBT-v1.1.0.zip](https://github.com/KrisCris/mhwilds-ascendance-obt-mods/releases/tag/SmithyUnlockedOBT-v1.1.0)
+**下载：** [SmithyUnlockedOBT-v1.1.0.zip](https://github.com/KrisCris/mhwilds-mods/releases/tag/SmithyUnlockedOBT-v1.1.0)
 
 ## 功能
 

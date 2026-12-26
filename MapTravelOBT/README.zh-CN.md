@@ -7,7 +7,7 @@
 这是一个用于《怪物猎人 荒野》"Ascendance" 公开测试版（OBT）的 REFramework Lua 模组。测试版在任务外封锁了世界地图。
 本模组让世界地图随处都能打开（包括大集会所），并像正式版一样从地图移动到某个地区和营地。炎王龙和喷冲鸟也会出现在各自的地区。
 
-**下载：** [MapTravelOBT-v1.1.0.zip](https://github.com/KrisCris/mhwilds-ascendance-obt-mods/releases/tag/MapTravelOBT-v1.1.0)
+**下载：** [MapTravelOBT-v1.1.0.zip](https://github.com/KrisCris/mhwilds-mods/releases/tag/MapTravelOBT-v1.1.0)
 
 ## 功能
 

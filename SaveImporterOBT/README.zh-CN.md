@@ -7,7 +7,7 @@
 这是一个用于《怪物猎人 荒野》"Ascendance" 公开测试版（OBT）的 REFramework Lua 模组，附带一个小的 REFramework 插件。
 它分四步把正式版存档里的一名猎人复制到测试版，并且先备份测试版的存档。
 
-**下载：** [SaveImporterOBT-v1.0.3.zip](https://github.com/KrisCris/mhwilds-ascendance-obt-mods/releases/tag/SaveImporterOBT-v1.0.3)
+**下载：** [SaveImporterOBT-v1.0.3.zip](https://github.com/KrisCris/mhwilds-mods/releases/tag/SaveImporterOBT-v1.0.3)
 
 ## 功能
 

@@ -8,7 +8,7 @@ A REFramework Lua mod for the Monster Hunter Wilds "Ascendance" open beta (OBT).
 world map outside a quest. This mod lets it open anywhere, the Grand Hub included, and travel from
 it to a region and camp, as in the full game. Teostra and Araketa also show up in their regions.
 
-**Download:** [MapTravelOBT-v1.1.0.zip](https://github.com/KrisCris/mhwilds-ascendance-obt-mods/releases/tag/MapTravelOBT-v1.1.0)
+**Download:** [MapTravelOBT-v1.1.0.zip](https://github.com/KrisCris/mhwilds-mods/releases/tag/MapTravelOBT-v1.1.0)
 
 ## Features
 

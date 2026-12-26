@@ -8,7 +8,7 @@ A REFramework Lua mod, with a small REFramework plugin, for the Monster Hunter W
 open beta (OBT). It copies a hunter from the full game's save into the beta in four steps,
 and backs up the beta's saves first.
 
-**Download:** [SaveImporterOBT-v1.0.3.zip](https://github.com/KrisCris/mhwilds-ascendance-obt-mods/releases/tag/SaveImporterOBT-v1.0.3)
+**Download:** [SaveImporterOBT-v1.0.3.zip](https://github.com/KrisCris/mhwilds-mods/releases/tag/SaveImporterOBT-v1.0.3)
 
 ## What it does
 

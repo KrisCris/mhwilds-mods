@@ -8,7 +8,7 @@ A REFramework Lua mod for the Monster Hunter Wilds "Ascendance" open beta (OBT).
 the smithy off: the smith only says they aren't ready yet. This mod opens the smithy menu after that
 line and fixes what stops forging from working in the beta.
 
-**Download:** [SmithyUnlockedOBT-v1.1.0.zip](https://github.com/KrisCris/mhwilds-ascendance-obt-mods/releases/tag/SmithyUnlockedOBT-v1.1.0)
+**Download:** [SmithyUnlockedOBT-v1.1.0.zip](https://github.com/KrisCris/mhwilds-mods/releases/tag/SmithyUnlockedOBT-v1.1.0)
 
 ## Features
 
