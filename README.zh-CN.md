@@ -11,6 +11,7 @@
 | [<img src="RareEndemicLife/images/cover.jpg" width="240" alt="稀有环境生物"><br>**稀有环境生物 Rare Endemic Life**](RareEndemicLife/README.zh-CN.md) | 稀有环境生物和大型鱼必定出现，地图也会在环境生物可能出现的每个地点显示图示。 | [v1.6.2](https://github.com/KrisCris/mhwilds-mods/releases/tag/RareEndemicLife-v1.6.2) |
 | [<img src="RareResources/images/cover.jpg" width="240" alt="稀有资源"><br>**稀有资源 Rare Resources**](RareResources/README.zh-CN.md) | 让稀有资源一有机会就出现。也可以选择不受时期和时间段限制，让它们随时出现。 | [v1.3.0](https://github.com/KrisCris/mhwilds-mods/releases/tag/RareResources-v1.3.0) |
 | [<img src="CrownSizes/images/cover.jpg" width="240" alt="金冠尺寸：怪物与鱼"><br>**金冠尺寸：怪物与鱼 Crown Sizes: Monsters & Fish**](CrownSizes/README.zh-CN.md) | 让怪物和鱼以金冠尺寸出现：怪物可选大金冠或小金冠，鱼为大金冠。 | [v2.1.0](https://github.com/KrisCris/mhwilds-mods/releases/tag/CrownSizes-v2.1.0) |
+| [<img src="LuckyDog/images/cover.jpg" width="240" alt="无限激运票"><br>**无限激运票 LuckyDog**](LuckyDog/README.zh-CN.md) | 让激运票始终保持全满，永远用不完，并在承接或参加任务时自动使用。两项功能都可以单独关闭。 | [v1.2.1](https://github.com/KrisCris/mhwilds-mods/releases/tag/LuckyDog-v1.2.1) |
 
 ## MHWilds Ascendance OBT 模组
 
@@ -37,4 +38,4 @@
 
 ## 许可证
 
-[MIT](LICENSE)
+[MIT](LICENSE)。[LuckyDog](LuckyDog/README.zh-CN.md) 除外，禁止转载。

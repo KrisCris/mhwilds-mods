@@ -12,6 +12,7 @@ own folder and works on its own.
 | [<img src="RareEndemicLife/images/cover.jpg" width="240" alt="Rare Endemic Life"><br>**Rare Endemic Life**](RareEndemicLife) | Rare endemic life and the big fish always appear, and the map shows an icon at every place where endemic life can be. | [v1.6.2](https://github.com/KrisCris/mhwilds-mods/releases/tag/RareEndemicLife-v1.6.2) |
 | [<img src="RareResources/images/cover.jpg" width="240" alt="Rare Resources"><br>**Rare Resources**](RareResources) | Makes rare resources show up whenever possible. Optionally, you can make them show up at any time, ignoring season and time of day. | [v1.3.0](https://github.com/KrisCris/mhwilds-mods/releases/tag/RareResources-v1.3.0) |
 | [<img src="CrownSizes/images/cover.jpg" width="240" alt="Crown Sizes: Monsters & Fish"><br>**Crown Sizes: Monsters & Fish**](CrownSizes) | Makes monsters and fish show up with crowns: large or small crowns for monsters, large crowns for fish. | [v2.1.0](https://github.com/KrisCris/mhwilds-mods/releases/tag/CrownSizes-v2.1.0) |
+| [<img src="LuckyDog/images/cover.jpg" width="240" alt="LuckyDog - Infinite Lucky Vouchers"><br>**LuckyDog - Infinite Lucky Vouchers**](LuckyDog) | Keeps your Lucky Vouchers full, so you never run out, and uses one on every quest you post or join. You can turn off either. | [v1.2.1](https://github.com/KrisCris/mhwilds-mods/releases/tag/LuckyDog-v1.2.1) |
 
 ## MHWilds Ascendance OBT Mods
 
@@ -40,4 +41,4 @@ plugin.
 
 ## License
 
-[MIT](LICENSE)
+[MIT](LICENSE), except [LuckyDog](LuckyDog), which may not be republished.
