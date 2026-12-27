@@ -4,28 +4,25 @@
 
 ![Rare Resources](images/cover.jpg)
 
-A REFramework Lua mod for Monster Hunter Wilds. Big rare resources, active gathering points,
-Wyvernsprouts and Ancient Wyvern Coins come as often as possible, and the menu shows where and when to
-find every rare resource.
+Makes rare resources in Monster Hunter Wilds show up far more often. Supports big rare spots like
+Genesis Opal and Auric Oil, active gathering points, the Queen Rafflesia, Wyvernsprouts and Ancient
+Wyvern Coins. You choose which ones, and whether they wait for their season. An in-game list shows
+where and when to find them.
 
 **Download:** [RareResources-v1.3.0.zip](https://github.com/KrisCris/mhwilds-mods/releases/tag/RareResources-v1.3.0)
 
 ## Features
 
-Everything is off until you tick it:
-
-- **Big rare spots: As often as possible.** Genesis Opal, Auric Oil, Great Windward Aloe and so on
-  appear at every chance the game has for them, up to three at once. Where several kinds share a
-  season, click the star of those that should come first. The Queen Rafflesia blooms in every Plenty,
-  too.
-- **Ordinary spots: Always active.** Better items or more of them.
-- **Both: Ignore season and time of day.** What the two boxes above bring comes in every season, and
-  the Queen Rafflesia and the Ephemeral Blossom bloom at any time.
-- **Remains of small monsters: Always grow a Wyvernsprout**, on every kind on which one can grow.
-- **Ancient Wyvern Coin: Things that can drop it always do**, such as Falling Boulders.
-
-The list shows the season, rarity, gathering point and areas of every rare find, in English, 繁體中文
-or 简体中文.
+- **Big rare spots** like Genesis Opal, Auric Oil and Great Windward Aloe appear as often as the game
+  allows, up to three at once. If several share a season, you choose which come first. The Queen
+  Rafflesia blooms in every Plenty.
+- **Ordinary gathering points** are always active and give more or better items.
+- **Wyvernsprouts** grow on every small monster carcass that can have one.
+- **Ancient Wyvern Coins** always drop from things that can hold one, such as Falling Boulders.
+- **Any season, any time of day:** an option for the big spots, the ordinary gathering points, the
+  Queen Rafflesia and the Ephemeral Blossom.
+- **A list for each region** shows its rare finds with season, rarity, gathering point and areas, in
+  English, 繁體中文 or 简体中文.
 
 ## Requirements
 
@@ -39,8 +36,8 @@ Copy the `reframework` folder from the zip into the game folder
 
 ## Settings
 
-Open the REFramework menu (**Insert** by default) → **Script Generated UI** → **Rare Resources**.
-Settings are saved in `reframework/data/RareResources.json`.
+Everything is off at first. Turn on what you want in the REFramework menu (**Insert** by default) →
+**Script Generated UI** → **Rare Resources**. Settings are saved in `reframework/data/RareResources.json`.
 
 ## Notes
 
