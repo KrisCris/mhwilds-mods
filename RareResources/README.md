@@ -4,14 +4,15 @@
 
 ![Rare Resources](images/cover.jpg)
 
-A REFramework Lua mod for Monster Hunter Wilds. Rare finds come as often as the game allows, and the
-menu lists all of them for every region.
+A REFramework Lua mod for Monster Hunter Wilds. Big rare resources, active gathering points,
+Wyvernsprouts and Ancient Wyvern Coins come as often as possible, and the menu shows where and when to
+find every rare resource.
 
 **Download:** [RareResources-v1.3.0.zip](https://github.com/KrisCris/mhwilds-mods/releases/tag/RareResources-v1.3.0)
 
 ## Features
 
-Five tick boxes, all off by default:
+Everything is off until you tick it:
 
 - **Big rare spots: As often as possible.** Genesis Opal, Auric Oil, Great Windward Aloe and so on
   appear at every chance the game has for them, up to three at once. Where several kinds share a

@@ -10,7 +10,7 @@ own folder and works on its own.
 | Mod | What it does | Status |
 | --- | --- | --- |
 | [<img src="RareEndemicLife/images/cover.jpg" width="240" alt="Rare Endemic Life"><br>**Rare Endemic Life**](RareEndemicLife) | Rare endemic life and the big fish always appear, and the map shows an icon at every place where endemic life can be. | [v1.6.1](https://github.com/KrisCris/mhwilds-mods/releases/tag/RareEndemicLife-v1.6.1) |
-| [<img src="RareResources/images/cover.jpg" width="240" alt="Rare Resources"><br>**Rare Resources**](RareResources) | Rare finds come as often as the game allows, and the menu lists all of them for every region. | [v1.3.0](https://github.com/KrisCris/mhwilds-mods/releases/tag/RareResources-v1.3.0) |
+| [<img src="RareResources/images/cover.jpg" width="240" alt="Rare Resources"><br>**Rare Resources**](RareResources) | Big rare resources, active gathering points, Wyvernsprouts and Ancient Wyvern Coins come as often as possible, and the menu shows where and when to find every rare resource. | [v1.3.0](https://github.com/KrisCris/mhwilds-mods/releases/tag/RareResources-v1.3.0) |
 
 ## MHWilds Ascendance OBT Mods
 
