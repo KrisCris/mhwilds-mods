@@ -7,7 +7,7 @@
 A REFramework Lua mod for Monster Hunter Wilds. Rare endemic life and the big fish always appear
 wherever the game has them, and the map shows an icon at every place where endemic life can be.
 
-**Download:** [RareEndemicLife-v1.6.1.zip](https://github.com/KrisCris/mhwilds-mods/releases/tag/RareEndemicLife-v1.6.1)
+**Download:** [RareEndemicLife-v1.6.2.zip](https://github.com/KrisCris/mhwilds-mods/releases/tag/RareEndemicLife-v1.6.2)
 
 ## Features
 
@@ -50,6 +50,7 @@ Ghaso. Rare Endemic Life is written from scratch and uses no code or data from i
 
 ## Changelog
 
+- **1.6.2:** the menu now switches right away when you change the game's language.
 - **1.6.1:** first release.
 
 ## License

@@ -1,6 +1,6 @@
 ---@diagnostic disable: undefined-global
 
--- Rare Endemic Life 1.6.1
+-- Rare Endemic Life 1.6.2
 -- Author: _connlost
 -- Credit to "Rare endemic life 100 percent chance" for the idea
 
@@ -2292,16 +2292,19 @@ local TEXTS = {
 local DAY = { "DAWN", "MORNING", "DAYTIME", "EVENING", "NIGHT", "MIDNIGHT" }
 
 -- What is drawn: { column = <of LABELS>, english = <the names, too>, where = <the note on the map>, marked = <the one on what the
--- game marks itself>, regions = { { key, stage, name } }, kinds = { rare = {}, common = {} } }. For a kind see kinds_of.
+-- game marks itself>, regions = { { key, stage, name } }, kinds = { rare = {}, common = {} }, language = <the game's when it was
+-- written>, named = <whether the game had texts by then> }. For a kind see kinds_of.
 local shown = { column = 1, where = "", marked = "", regions = {}, kinds = { rare = {}, common = {} } }
 local translated        -- the same in the game's language, until a font shows it
 local font = { at = 0 } -- at: the font in use or being tried, 0 for the menu's own; good: it has every letter
-local next_try = 0      -- when to ask for the texts again after an error
+local next_try = 0      -- when to ask for the texts again if the game had none
 
 local function game_text(view, guid)
     local text
     if view.english then text = names.get_in:call(nil, guid, names.english) else text = names.get:call(nil, guid) end
-    return text and text ~= "" and text or nil
+    if not text or text == "" then return nil end
+    view.named = true
+    return text
 end
 
 local function text_of(view, name) return game_text(view, names.find:call(nil, name)) end
@@ -2537,11 +2540,15 @@ local function has_letters(view)
     return true
 end
 
--- Everything in the game's language as soon as a font shows it, until then in English.
+-- Everything in the game's language as soon as a font shows it, until then in English. The player can change the language at any
+-- time, also while the menu is open.
 local function prepare()
-    if menu_changed and os.clock() >= next_try then
-        shown, translated = new_view(1, true), new_view(COLUMNS[names.language:call(nil)] or 1)
-        menu_changed, font.tries = false, 0
+    local language = os.clock() >= next_try and names.language:call(nil)
+    if language and (menu_changed or language ~= shown.language) then
+        shown, translated = new_view(1, true), new_view(COLUMNS[language] or 1)
+        shown.language, translated.language, font.tries = language, language, 0
+        menu_changed = not (stopped or translated.named)
+        if menu_changed then next_try = os.clock() + 1 end
         if not font.good then font.at = 0 end
     end
     if not translated then return end
@@ -3048,10 +3055,10 @@ end
 
 re.on_draw_ui(function()
     if not imgui.tree_node("Rare Endemic Life") then
-        menu_changed = true -- the language may be another one next time
+        menu_changed = true -- opened again, it also looks for a font again
         return
     end
-    if not pcall(prepare) then translated, next_try = nil, os.clock() + 1 end -- the game's texts may not be there yet
+    if not pcall(prepare) then translated, next_try = nil, os.clock() + 1 end
     local own_font = font.good and font.at > 0
     if own_font then imgui.push_font(font[font.at]) end
     if stopped then draw_problem() else draw_menu() end

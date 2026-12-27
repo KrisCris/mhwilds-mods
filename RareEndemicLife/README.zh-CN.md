@@ -7,7 +7,7 @@
 这是一个用于《怪物猎人 荒野》的 REFramework Lua 模组。稀有环境生物和大型鱼会在游戏原本设定的地点必定出现，
 地图也会在环境生物可能出现的每个地点显示图示。
 
-**下载：** [RareEndemicLife-v1.6.1.zip](https://github.com/KrisCris/mhwilds-mods/releases/tag/RareEndemicLife-v1.6.1)
+**下载：** [RareEndemicLife-v1.6.2.zip](https://github.com/KrisCris/mhwilds-mods/releases/tag/RareEndemicLife-v1.6.2)
 
 ## 功能
 
@@ -46,6 +46,7 @@
 
 ## 更新记录
 
+- **1.6.2：** 更改游戏语言后，模组菜单现在会立即切换。
 - **1.6.1：** 首个版本。
 
 ## 许可证

@@ -9,7 +9,7 @@ own folder and works on its own.
 
 | Mod | What it does | Status |
 | --- | --- | --- |
-| [<img src="RareEndemicLife/images/cover.jpg" width="240" alt="Rare Endemic Life"><br>**Rare Endemic Life**](RareEndemicLife) | Rare endemic life and the big fish always appear, and the map shows an icon at every place where endemic life can be. | [v1.6.1](https://github.com/KrisCris/mhwilds-mods/releases/tag/RareEndemicLife-v1.6.1) |
+| [<img src="RareEndemicLife/images/cover.jpg" width="240" alt="Rare Endemic Life"><br>**Rare Endemic Life**](RareEndemicLife) | Rare endemic life and the big fish always appear, and the map shows an icon at every place where endemic life can be. | [v1.6.2](https://github.com/KrisCris/mhwilds-mods/releases/tag/RareEndemicLife-v1.6.2) |
 | [<img src="RareResources/images/cover.jpg" width="240" alt="Rare Resources"><br>**Rare Resources**](RareResources) | Makes rare resources show up whenever possible. Optionally, you can make them show up at any time, ignoring season and time of day. | [v1.3.0](https://github.com/KrisCris/mhwilds-mods/releases/tag/RareResources-v1.3.0) |
 
 ## MHWilds Ascendance OBT Mods
