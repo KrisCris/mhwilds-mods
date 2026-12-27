@@ -4,10 +4,8 @@
 
 ![Rare Resources](images/cover.jpg)
 
-Makes rare resources in Monster Hunter Wilds show up far more often. Supports big rare spots like
-Genesis Opal and Auric Oil, active gathering points, the Queen Rafflesia, Wyvernsprouts and Ancient
-Wyvern Coins. You choose which ones, and whether they wait for their season. An in-game list shows
-where and when to find them.
+Makes rare resources in Monster Hunter Wilds show up whenever possible. Optionally, you can make them
+show up at any time, ignoring season and time of day.
 
 **Download:** [RareResources-v1.3.0.zip](https://github.com/KrisCris/mhwilds-mods/releases/tag/RareResources-v1.3.0)
 

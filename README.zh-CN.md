@@ -9,7 +9,7 @@
 | 模组 | 功能 | 状态 |
 | --- | --- | --- |
 | [<img src="RareEndemicLife/images/cover.jpg" width="240" alt="稀有环境生物"><br>**稀有环境生物 Rare Endemic Life**](RareEndemicLife/README.zh-CN.md) | 稀有环境生物和大型鱼必定出现，地图也会在环境生物可能出现的每个地点显示图示。 | [v1.6.1](https://github.com/KrisCris/mhwilds-mods/releases/tag/RareEndemicLife-v1.6.1) |
-| [<img src="RareResources/images/cover.jpg" width="240" alt="稀有资源"><br>**稀有资源 Rare Resources**](RareResources/README.zh-CN.md) | 大幅提高大型稀有采集点、活跃化的采集点、女王大花草、冬龙夏草和老旧龙雕币的出现频率。 | [v1.3.0](https://github.com/KrisCris/mhwilds-mods/releases/tag/RareResources-v1.3.0) |
+| [<img src="RareResources/images/cover.jpg" width="240" alt="稀有资源"><br>**稀有资源 Rare Resources**](RareResources/README.zh-CN.md) | 让稀有资源一有机会就出现。也可以选择不受时期和时间段限制，让它们随时出现。 | [v1.3.0](https://github.com/KrisCris/mhwilds-mods/releases/tag/RareResources-v1.3.0) |
 
 ## MHWilds Ascendance OBT 模组
 
