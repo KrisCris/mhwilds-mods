@@ -48,7 +48,7 @@ The importer only reads the full game's save folder and never writes to it.
 - The Monster Hunter Wilds "Ascendance" beta on Steam, and your full-game save
   (`Steam\userdata\<your Steam ID>\2246340\remote\win64_save`, files `data00-1.bin` and
   `data001Slot.bin`).
-- [REFramework](https://github.com/praydog/REFramework). Tested with v1.5.9.1 (build 725).
+- [REFramework](https://github.com/praydog/REFramework-nightly/releases). Tested with REF Nightly 01471.
 - The helper plugin `reframework/plugins/BetaSaveImportHelper.dll`, which is in the zip. It opens
   the folder picker, copies the save, converts a save from another Steam account, makes the backup
   and lists the beta's save files, so the mod can check name card photos. To build it from source instead, run

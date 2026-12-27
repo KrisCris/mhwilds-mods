@@ -25,8 +25,8 @@ For the "Ascendance" open beta.
 ## Requirements
 
 - Monster Hunter Wilds on Steam, or its "Ascendance" beta for the OBT mods.
-- [REFramework](https://github.com/praydog/REFramework). Tested with v1.5.9.1 (build 737, the OBT mods
-  with build 725).
+- [REFramework](https://github.com/praydog/REFramework-nightly/releases). Tested with REF Nightly
+  01474 (the OBT mods with 01471).
 
 Each mod's settings are in the REFramework menu (**Insert** by default) → **Script Generated UI**.
 

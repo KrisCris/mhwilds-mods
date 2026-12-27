@@ -27,7 +27,7 @@ it to a region and camp, as in the full game. Teostra and Araketa also show up i
 ## Requirements
 
 - The Monster Hunter Wilds "Ascendance" beta on Steam.
-- [REFramework](https://github.com/praydog/REFramework). Tested with v1.5.9.1 (build 725).
+- [REFramework](https://github.com/praydog/REFramework-nightly/releases). Tested with REF Nightly 01471.
 
 ## Install
 

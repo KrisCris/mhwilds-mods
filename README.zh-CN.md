@@ -24,7 +24,7 @@
 ## 需要
 
 - Steam 上的《怪物猎人 荒野》；OBT 模组需要它的 "Ascendance" 测试版。
-- [REFramework](https://github.com/praydog/REFramework)。已在 v1.5.9.1 上测试（build 737，OBT 模组为 build 725）。
+- [REFramework](https://github.com/praydog/REFramework-nightly/releases)。已在 REF Nightly 01474 上测试（OBT 模组为 01471）。
 
 每个模组的设置都在 REFramework 菜单（默认按 **Insert**）→ **Script Generated UI** 里。
 

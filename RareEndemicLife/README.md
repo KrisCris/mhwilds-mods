@@ -21,7 +21,7 @@ wherever the game has them, and the map shows an icon at every place where endem
 ## Requirements
 
 - Monster Hunter Wilds on Steam.
-- [REFramework](https://github.com/praydog/REFramework). Tested with v1.5.9.1 (build 737).
+- [REFramework](https://github.com/praydog/REFramework-nightly/releases). Tested with REF Nightly 01474.
 
 ## Install
 

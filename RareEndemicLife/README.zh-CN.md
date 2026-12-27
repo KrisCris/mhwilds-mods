@@ -19,7 +19,7 @@
 ## 需要
 
 - Steam 上的《怪物猎人 荒野》。
-- [REFramework](https://github.com/praydog/REFramework)。已在 v1.5.9.1（build 737）上测试。
+- [REFramework](https://github.com/praydog/REFramework-nightly/releases)。已在 REF Nightly 01474 上测试。
 
 ## 安装
 

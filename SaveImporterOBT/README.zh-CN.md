@@ -39,7 +39,7 @@
 
 - Steam 上的《怪物猎人 荒野》"Ascendance" 测试版，以及你的正式版存档
   （`Steam\userdata\<你的 Steam ID>\2246340\remote\win64_save` 里的 `data00-1.bin` 和 `data001Slot.bin`）。
-- [REFramework](https://github.com/praydog/REFramework)。已在 v1.5.9.1（build 725）上测试。
+- [REFramework](https://github.com/praydog/REFramework-nightly/releases)。已在 REF Nightly 01471 上测试。
 - 辅助插件 `reframework/plugins/BetaSaveImportHelper.dll`，压缩包里已经带了。它负责打开文件夹选择器、复制存档、转换其他 Steam 账号的存档和备份，并列出测试版的存档文件，供模组检查猎人简介照片。
   想从源码编译的话，运行 `reframework/plugins_src/BetaSaveImportHelper/build.cmd`（需要装有 C++ 工作负载的
   Visual Studio 2022 或更新版本；编译时要关闭游戏）。
