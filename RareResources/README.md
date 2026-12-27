@@ -43,18 +43,12 @@ Settings are saved in `reframework/data/RareResources.json`.
 
 ## Notes
 
-- Big rare spots come and go: 15 to 20 minutes each, once or twice per season.
 - The forecast that is already set runs out first, about 90 minutes. Resting in a tent makes a new one
   at once.
-- Unless the season is ignored, the Iceshard Cliffs only have big rare spots during Plenty, and
-  ordinary spots are only active during Plenty, in the Ruins of Wyveria only during the other two
-  seasons.
 - Active mining outcrops give no Lightcrystal in the Oilwell Basin and the Iceshard Cliffs, and in low
   rank no Machalite Ore there and in the Ruins of Wyveria. Untick the ordinary spots to collect those.
-- After unticking, big spots already in the forecast still come until you rest.
 - Playing together, the big rare spots are the host's. In a quest, the host's box also counts for
   coins.
-- A friend who joins later only gets the big spots that begin afterwards.
 - Remove "Rare And Big Resource Percent 100" first if you have it.
 
 ## Credits
