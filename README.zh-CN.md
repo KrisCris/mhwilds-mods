@@ -2,7 +2,7 @@
 
 # mhwilds-mods
 
-用于《怪物猎人 荒野》和它的 "Ascendance" 公开测试版（OBT）的 REFramework Lua 模组。每个模组有自己的文件夹，都可以单独使用。
+用于《怪物猎人 荒野》和它的 "Ascendance" 公开测试版（OBT）的 REFramework 模组。每个模组有自己的文件夹，都可以单独使用。
 
 ## MHWilds 模组
 
@@ -12,6 +12,7 @@
 | [<img src="RareResources/images/cover.jpg" width="240" alt="稀有资源"><br>**稀有资源 Rare Resources**](RareResources/README.zh-CN.md) | 让稀有资源一有机会就出现。也可以选择不受时期和时间段限制，让它们随时出现。 | [v1.3.0](https://github.com/KrisCris/mhwilds-mods/releases/tag/RareResources-v1.3.0) |
 | [<img src="CrownSizes/images/cover.jpg" width="240" alt="金冠尺寸：怪物与鱼"><br>**金冠尺寸：怪物与鱼 Crown Sizes: Monsters & Fish**](CrownSizes/README.zh-CN.md) | 让怪物和鱼以金冠尺寸出现：怪物可选大金冠或小金冠，鱼为大金冠。 | [v2.1.0](https://github.com/KrisCris/mhwilds-mods/releases/tag/CrownSizes-v2.1.0) |
 | [<img src="LuckyDog/images/cover.jpg" width="240" alt="无限激运票"><br>**无限激运票 LuckyDog**](LuckyDog/README.zh-CN.md) | 让激运票始终保持全满，永远用不完，并在承接或参加任务时自动使用。两项功能都可以单独关闭。 | [v1.2.1](https://github.com/KrisCris/mhwilds-mods/releases/tag/LuckyDog-v1.2.1) |
+| [<img src="HunterSkinFix/images/cover.jpg" width="240" alt="猎人皮肤修复"><br>**猎人皮肤修复 Hunter Skin Fix**](HunterSkinFix/README.zh-CN.md) | 淡化猎人膝盖和手肘上的深色斑块，让皮肤更光滑，可以用滑块实时调整。 | [v2.0.0](https://github.com/KrisCris/mhwilds-mods/releases/tag/HunterSkinFix-v2.0.0) |
 
 ## MHWilds Ascendance OBT 模组
 
@@ -28,13 +29,13 @@
 - Steam 上的《怪物猎人 荒野》；OBT 模组需要它的 "Ascendance" 测试版。
 - [REFramework](https://github.com/praydog/REFramework-nightly/releases)。已在 REF Nightly 01474 上测试（OBT 模组为 01471）。
 
-每个模组的设置都在 REFramework 菜单（默认按 **Insert**）→ **Script Generated UI** 里。
+每个模组的设置都在 REFramework 菜单（默认按 **Insert**）→ **Script Generated UI** 里，猎人皮肤修复的设置直接在菜单里。
 
 ## 下载和安装
 
 在 [Releases](https://github.com/KrisCris/mhwilds-mods/releases) 下载压缩包，把其中的 `reframework` 文件夹复制到游戏目录
 （`...\steamapps\common\MonsterHunterWilds`，OBT 模组为 `...\steamapps\common\MonsterHunterWildsBetatest`）。
-存档导入的压缩包里还带有它的辅助插件。
+存档导入的压缩包里还带有它的辅助插件。猎人皮肤修复是插件（DLL），复制前请先关闭游戏。
 
 ## 许可证
 
