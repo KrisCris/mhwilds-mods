@@ -6,7 +6,7 @@
 
 淡化猎人膝盖和手肘上的深色斑块，让皮肤更光滑。还可以提亮皮肤，并在游戏中实时调整每种效果的强度。
 
-**下载：** [HunterSkinFix-v2.0.0.zip](https://github.com/KrisCris/mhwilds-mods/releases/tag/HunterSkinFix-v2.0.0)
+**下载：** [HunterSkinFix-v2.0.1.zip](https://github.com/KrisCris/mhwilds-mods/releases/tag/HunterSkinFix-v2.0.1)
 
 ## 功能
 
@@ -43,7 +43,7 @@
 | Soften bumps | 柔化身体上的毛孔和肌肉线条。 | 0% |
 | Neck fade | 身体的变化从脖子往下逐渐过渡的程度，避免出现分界线。 | 50% |
 
-设置保存在 `reframework/data/HunterSkinFix/settings.txt`。
+设置保存在 `reframework/data/HunterSkinFix/settings.json`。
 
 ## 说明
 
@@ -52,6 +52,7 @@
 
 ## 更新记录
 
+- **2.0.1：** 设置改为保存在 JSON 文件中，2.0.0 的设置会保留。
 - **2.0.0：** 首个版本。
 
 ## 许可证

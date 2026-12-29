@@ -1,4 +1,4 @@
-// Hunter Skin Fix 2.0.0 - REFramework plugin for Monster Hunter Wilds.
+// Hunter Skin Fix 2.0.1 - REFramework plugin for Monster Hunter Wilds.
 // Author: _connlost
 //
 // Evens out the dark knee and elbow patches of the hunter's skin and can smooth and brighten it and soften the body's
@@ -19,6 +19,7 @@
 #include <algorithm>
 #include <array>
 #include <atomic>
+#include <cmath>
 #include <cstdarg>
 #include <cstdint>
 #include <cstdio>
@@ -30,6 +31,7 @@
 #include <mutex>
 #include <optional>
 #include <set>
+#include <sstream>
 #include <string>
 #include <thread>
 #include <unordered_map>
@@ -46,7 +48,7 @@ namespace fs = std::filesystem;
 namespace {
 
 constexpr const char* kName = "HunterSkinFix";
-constexpr const char* kVersion = "2.0.0";
+constexpr const char* kVersion = "2.0.1";
 
 const REFrameworkPluginInitializeParam* g_param = nullptr;
 fs::path g_dir;
@@ -197,37 +199,78 @@ skin::Settings look_of(const Options& o, Kind k) {
     return {0, 0, 0, 0, o.bumps / 100.0f, true, fade};
 }
 
-void load_options() {
-    std::ifstream f(g_dir / L"settings.txt");
-    std::string line;
+// Saved in settings.json. 2.0.0 and earlier used settings.txt ("knees = 60"), which is taken over once.
+struct Setting { const char* name; const char* old_name; bool Options::* flag; int Options::* percent; };
+constexpr Setting kSettings[] = {
+    {"Enabled", "enabled", &Options::enabled, nullptr},     {"IncludeFace", "face", &Options::face, nullptr},
+    {"Knees", "knees", nullptr, &Options::knees},           {"Elbows", "elbows", nullptr, &Options::elbows},
+    {"Smoothing", "smoothing", nullptr, &Options::smoothing}, {"Brightness", "brightness", nullptr, &Options::brightness},
+    {"SoftenBumps", "bumps", nullptr, &Options::bumps},     {"NeckFade", "fade", nullptr, &Options::fade},
+};
+
+std::string read_text(const fs::path& p) {
+    std::ifstream f(p, std::ios::binary);
+    return {std::istreambuf_iterator<char>(f), {}};
+}
+
+// Finds `"Name": value`. A setting that is missing or can't be read keeps its default.
+Options from_json(const std::string& text) {
     Options o;
-    while (std::getline(f, line)) {
+    auto skip = [&](size_t i) { while (i < text.size() && strchr(" \t\r\n", text[i])) ++i; return i; };
+    for (const auto& s : kSettings) {
+        const std::string key = '"' + std::string(s.name) + '"';
+        size_t i = text.find(key);
+        if (i == text.npos || (i = skip(i + key.size())) >= text.size() || text[i] != ':') continue;
+        const char* at = text.c_str() + skip(i + 1);
+        char* end = nullptr;
+        double v = 0;
+        if (!strncmp(at, "true", 4)) v = 1;
+        else if (strncmp(at, "false", 5)) { v = strtod(at, &end); if (end == at || !std::isfinite(v)) continue; }
+        else if (s.percent) continue;
+        if (s.flag) o.*s.flag = v != 0;
+        else if (end) o.*s.percent = (int)std::lround(std::clamp(v, 0.0, 100.0));
+    }
+    return o;
+}
+
+Options from_old_text(const std::string& text) {
+    Options o;
+    std::istringstream lines(text);
+    for (std::string line; std::getline(lines, line);) {
         char key[32]{};
         int v = 0;
         if (sscanf_s(line.c_str(), " %31[a-z] = %d", key, (unsigned)sizeof(key), &v) != 2) continue;
-        const int p = std::clamp(v, 0, 100);
-        const std::string k = key;
-        if (k == "enabled") o.enabled = v != 0;
-        else if (k == "knees") o.knees = p;
-        else if (k == "elbows") o.elbows = p;
-        else if (k == "smoothing") o.smoothing = p;
-        else if (k == "brightness") o.brightness = p;
-        else if (k == "bumps") o.bumps = p;
-        else if (k == "fade") o.fade = p;
-        else if (k == "face") o.face = v != 0;
+        for (const auto& s : kSettings) if (!strcmp(key, s.old_name)) { if (s.flag) o.*s.flag = v != 0; else o.*s.percent = std::clamp(v, 0, 100); }
     }
-    g_options = o;
+    return o;
 }
 
-void save_options(const Options& o) {
-    const auto file = g_dir / L"settings.txt", temp = g_dir / L"settings.tmp";
+bool save_options(const Options& o) {
+    const auto file = g_dir / L"settings.json", temp = g_dir / L"settings.tmp";
     {
         std::ofstream f(temp, std::ios::trunc);
-        f << "enabled = " << (o.enabled ? 1 : 0) << "\nknees = " << o.knees << "\nelbows = " << o.elbows << "\nsmoothing = " << o.smoothing
-          << "\nbrightness = " << o.brightness << "\nface = " << (o.face ? 1 : 0) << "\nbumps = " << o.bumps << "\nfade = " << o.fade << "\n";
-        if (!f) return;
+        const char* before = "{\n";
+        for (const auto& s : kSettings) {
+            f << before << "    \"" << s.name << "\": ";
+            if (s.flag) f << (o.*s.flag ? "true" : "false"); else f << o.*s.percent;
+            before = ",\n";
+        }
+        f << "\n}\n";
+        f.close();
+        if (!f) return false;
     }
-    MoveFileExW(temp.c_str(), file.c_str(), MOVEFILE_REPLACE_EXISTING);
+    return MoveFileExW(temp.c_str(), file.c_str(), MOVEFILE_REPLACE_EXISTING) != 0;
+}
+
+void load_options() {
+    std::error_code ec;
+    const auto file = g_dir / L"settings.json", old = g_dir / L"settings.txt";
+    if (fs::exists(file, ec)) g_options = from_json(read_text(file));
+    else if (fs::exists(old, ec)) {
+        g_options = from_old_text(read_text(old));
+        if (save_options(g_options)) fs::remove(old, ec);
+        logline("SETTINGS taken over from settings.txt");
+    }
 }
 
 // ------------------------------------------------------------------------------------------------

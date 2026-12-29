@@ -7,7 +7,7 @@
 Evens out the dark patches on your hunter's knees and elbows and smooths the skin. You can also brighten
 it and choose how strong each effect is, live in the game.
 
-**Download:** [HunterSkinFix-v2.0.0.zip](https://github.com/KrisCris/mhwilds-mods/releases/tag/HunterSkinFix-v2.0.0)
+**Download:** [HunterSkinFix-v2.0.1.zip](https://github.com/KrisCris/mhwilds-mods/releases/tag/HunterSkinFix-v2.0.1)
 
 ## Features
 
@@ -46,7 +46,7 @@ Open the REFramework menu (**Insert** by default) → **Hunter Skin Fix**.
 | Soften bumps | Softens pores and muscle lines on the body. | 0% |
 | Neck fade | How gradually the body's changes start below the neck, so no edge shows. | 50% |
 
-Settings are saved in `reframework/data/HunterSkinFix/settings.txt`.
+Settings are saved in `reframework/data/HunterSkinFix/settings.json`.
 
 ## Notes
 
@@ -55,6 +55,7 @@ Settings are saved in `reframework/data/HunterSkinFix/settings.txt`.
 
 ## Changelog
 
+- **2.0.1:** settings are saved as JSON. Your settings from 2.0.0 are kept.
 - **2.0.0:** first release.
 
 ## License
