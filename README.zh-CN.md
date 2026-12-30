@@ -12,7 +12,7 @@
 | [<img src="RareResources/images/cover.jpg" width="240" alt="稀有资源"><br>**稀有资源 Rare Resources**](RareResources/README.zh-CN.md) | 让稀有资源一有机会就出现。也可以选择不受时期和时间段限制，让它们随时出现。 | [v1.3.0](https://github.com/KrisCris/mhwilds-mods/releases/tag/RareResources-v1.3.0) |
 | [<img src="CrownSizes/images/cover.jpg" width="240" alt="金冠尺寸：怪物与鱼"><br>**金冠尺寸：怪物与鱼 Crown Sizes: Monsters & Fish**](CrownSizes/README.zh-CN.md) | 让怪物和鱼以金冠尺寸出现：怪物可选大金冠或小金冠，鱼为大金冠。 | [v2.1.0](https://github.com/KrisCris/mhwilds-mods/releases/tag/CrownSizes-v2.1.0) |
 | [<img src="LuckyDog/images/cover.jpg" width="240" alt="无限激运票"><br>**无限激运票 LuckyDog**](LuckyDog/README.zh-CN.md) | 让激运票始终保持全满，永远用不完，并在承接或参加任务时自动使用。两项功能都可以单独关闭。 | [v1.2.1](https://github.com/KrisCris/mhwilds-mods/releases/tag/LuckyDog-v1.2.1) |
-| [<img src="HunterSkinFix/images/cover.jpg" width="240" alt="猎人皮肤修复"><br>**猎人皮肤修复 Hunter Skin Fix**](HunterSkinFix/README.zh-CN.md) | 淡化猎人膝盖和手肘上的深色斑块，让皮肤更光滑，可以用滑块实时调整。 | [v2.0.1](https://github.com/KrisCris/mhwilds-mods/releases/tag/HunterSkinFix-v2.0.1) |
+| [<img src="HunterSkinFix/images/cover.jpg" width="240" alt="猎人皮肤修复"><br>**猎人皮肤修复 Hunter Skin Fix**](HunterSkinFix/README.zh-CN.md) | 淡化猎人膝盖和手肘上的深色斑块，让皮肤更光滑，可以用滑块实时调整。NPC 也可以调整。 | [v2.1.0](https://github.com/KrisCris/mhwilds-mods/releases/tag/HunterSkinFix-v2.1.0) |
 
 ## MHWilds Ascendance OBT 模组
 

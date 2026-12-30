@@ -417,7 +417,7 @@ struct Smoother {
 // ------------------------------------------------------------------------------------------------
 // knee and elbow patches
 // ------------------------------------------------------------------------------------------------
-enum class Part { BodyFemale, BodyMale, Face };
+enum class Part { BodyFemale, BodyMale, Face, Other };   // Other: a body laid out differently, without known patches
 enum Kind { Knee, Elbow };
 struct Patch { float cx, cy, rx, ry; Kind kind; int limb; float soften; };   // ellipse in units
 // soften: share of the fine lines taken out
@@ -437,6 +437,7 @@ struct Settings {
     float soften = 0.0f;                                               // of the bumps, 0..1
     bool face = true;                                                  // false: the face stays as it is, the body meets it at the neck
     float fade = 0.5f;                                                 // how far down from the neck the body meets it, of 220 mm
+    float tone = 1.0f;                                                 // how much lighter the body is that this face sits on, see neck_tone
     bool operator==(const Settings&) const = default;
 };
 
@@ -467,6 +468,29 @@ inline float neck(float x, float y, float fade) {
 struct Mip { int w, h; std::vector<uint8_t> blocks; };   // rows of 4x4 BC7 blocks (bumps: rows of RGBA texels) without padding
 
 inline int mip_count(int w, int h) { int n = 1; while (std::min(w, h) >> n >= 4) ++n; return n; }
+
+// How light the skin is at the front of the neck, where head and body meet (linear light, 0 if there is nothing). The heads of
+// named characters are painted in their final colour while most bodies are grey and coloured by the game, so the same skin can
+// be lighter in one texture than in the other. How much "Brightness" lifts a tone depends on the tone: heads go by their body's.
+inline float neck_tone(Part part, Format format, int w, int h, const std::vector<uint8_t>& blocks) {
+    const bool face = part == Part::Face;
+    const float x0 = face ? 0.42f : 0.303f, x1 = face ? 0.58f : 0.365f, y0 = face ? 0.90f : 0.084f, y1 = face ? 0.96f : 0.0977f;
+    const int bytes = block_bytes(format), bw = w / 4;
+    double sum = 0;
+    int count = 0;
+    Block px;
+    for (int by = int(y0 * float(h)) / 4; by < std::max(int(y1 * float(h)) / 4, int(y0 * float(h)) / 4 + 1); ++by)
+        for (int bx = int(x0 * float(w)) / 4; bx < int(x1 * float(w)) / 4; ++bx) {
+            decode(format, &blocks[(size_t(by) * bw + bx) * bytes], px);
+            for (int k = 0; k < 16; ++k, ++count) sum += 0.2126 * to_linear(px.px[k][0]) + 0.7152 * to_linear(px.px[k][1]) + 0.0722 * to_linear(px.px[k][2]);
+        }
+    return count ? std::max(float(sum / count), 0.001f) : 0;
+}
+// The factor for Settings::tone. Tones that are nearly the same belong to a pair the game's artists matched already.
+inline float tone_for(float body, float face) {
+    const float r = body > 0 && face > 0 ? body / face : 1;
+    return r > 0.85f && r < 1.18f ? 1.0f : std::clamp(std::round(r * 50) / 50, 0.25f, 4.0f);
+}
 
 class Texture {
 public:
@@ -538,7 +562,7 @@ private:
                     }
                 }
         });
-        if (part_ != Part::Face) patches(rgb);
+        if (patched()) patches(rgb);
         image_.resize(n * 3);
         smooth_.assign(n * 3, 0);
         for (int i = 0; i < 3; ++i)
@@ -708,7 +732,7 @@ private:
             for (int i = 0; i < 3; ++i) c[i] = (float(image_[at + i]) + smooth * float(smooth_[at + i])) * (1.0f / kScale);
             bool linear = false;
             float l[3];
-            if (part_ != Part::Face)
+            if (patched())
                 for (int p = 0; p < 4; ++p) {
                     const Patch& pt = kPatches[part_ == Part::BodyMale][p];
                     const float k = pt.kind == Knee ? s.knees : s.elbows;
@@ -726,7 +750,7 @@ private:
                 }
             if (bright > 0) {
                 if (!linear) for (int i = 0; i < 3; ++i) l[i] = to_linear(c[i]);
-                const float lum = 0.2126f * l[0] + 0.7152f * l[1] + 0.0722f * l[2];
+                const float lum = (0.2126f * l[0] + 0.7152f * l[1] + 0.0722f * l[2]) * s.tone;
                 // skin tones get lighter, dark lines (lips, lashes, nostrils) stay, nothing goes past white
                 const float gain = 1 + bright * 0.75f * smoothstep(0.03f, 0.22f, lum) * std::max(0.0f, 1 - lum);
                 for (float& v : l) v *= gain;
@@ -738,6 +762,7 @@ private:
         }
     }
 
+    bool patched() const { return part_ == Part::BodyFemale || part_ == Part::BodyMale; }
     static constexpr int kSheets = 4;
     static constexpr float kWidest = 1.6f;   // of the ellipse
     static constexpr float kGrainKept = 0.45f, kGrainMax = 8.0f;
