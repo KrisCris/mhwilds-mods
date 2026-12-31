@@ -15,6 +15,7 @@ own folder and works on its own.
 | [<img src="LuckyDog/images/cover.jpg" width="240" alt="LuckyDog - Infinite Lucky Vouchers"><br>**LuckyDog - Infinite Lucky Vouchers**](LuckyDog) | Keeps your Lucky Vouchers full, so you never run out, and uses one on every quest you post or join. You can turn off either. | [v1.2.1](https://github.com/KrisCris/mhwilds-mods/releases/tag/LuckyDog-v1.2.1) |
 | [<img src="HunterSkinFix/images/cover.jpg" width="240" alt="Hunter Skin Fix"><br>**Hunter Skin Fix**](HunterSkinFix) | Evens out the dark patches on your hunter's knees and elbows and smooths the skin, with sliders that work live. NPCs can be changed too. | [v2.1.0](https://github.com/KrisCris/mhwilds-mods/releases/tag/HunterSkinFix-v2.1.0) |
 | [<img src="EasyFishing/images/cover.jpg" width="240" alt="Easy Fishing"><br>**Easy Fishing**](EasyFishing) | Any lure works, fish bite at once, and your line never breaks. Optionally, you can land big fish at once and catch them with the Capture Net. | [v1.0.0](https://github.com/KrisCris/mhwilds-mods/releases/tag/EasyFishing-v1.0.0) |
+| [<img src="RocketNet/images/cover.jpg" width="240" alt="Rocket Net"><br>**Rocket Net**](RocketNet) | Makes your Capture Net fly fast and far. You set its speed, air time and drop with sliders. | [v1.0.0](https://github.com/KrisCris/mhwilds-mods/releases/tag/RocketNet-v1.0.0) |
 
 ## MHWilds Ascendance OBT Mods
 
