@@ -103,5 +103,7 @@
 
 ## 许可证
 
-[MIT](../LICENSE)。辅助插件的存档转换移植自 Michał Gębicki 的 [MandarinJuice](https://github.com/mi5hmash/MandarinJuice)（MIT 许可证），
-插件还使用了 REFramework 的插件 API 头文件（MIT 许可证）。详见 [NOTICE.md](reframework/plugins_src/BetaSaveImportHelper/NOTICE.md)。
+禁止转载本模组，包括视频附件和整合包。详见 [LICENSE](../LICENSE)。
+
+辅助插件的存档转换移植自 Michał Gębicki 的 [MandarinJuice](https://github.com/mi5hmash/MandarinJuice)（MIT 许可证），
+插件还使用了 REFramework 的插件 API 头文件（MIT 许可证）。两者仍适用各自的许可证，详见 [NOTICE.md](reframework/plugins_src/BetaSaveImportHelper/NOTICE.md)。

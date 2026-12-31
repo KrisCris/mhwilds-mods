@@ -55,4 +55,4 @@ Crown Sizes is written from scratch and uses no code from it.
 
 ## License
 
-[MIT](../LICENSE)
+You are not allowed to republish this mod. See [LICENSE](../LICENSE).

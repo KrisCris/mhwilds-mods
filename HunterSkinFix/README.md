@@ -71,4 +71,6 @@ Settings are saved in `reframework/data/HunterSkinFix/settings.json`.
 
 ## License
 
-[MIT](../LICENSE)
+You are not allowed to republish this mod. See [LICENSE](../LICENSE).
+The plugin uses REFramework's plugin API header, which stays under its own MIT License. See
+[NOTICE.md](reframework/plugins_src/HunterSkinFix/reframework/NOTICE.md).

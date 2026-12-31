@@ -43,4 +43,4 @@ plugin. Hunter Skin Fix is a plugin (DLL), so close the game before you copy it.
 
 ## License
 
-[MIT](LICENSE), except [LuckyDog](LuckyDog), which may not be republished.
+You are not allowed to republish these mods. See [LICENSE](LICENSE).

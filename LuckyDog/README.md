@@ -41,4 +41,4 @@ Both are on by default. Open the REFramework menu (**Insert** by default) → **
 
 ## License
 
-Please don't republish this mod. It is not covered by this repository's MIT license.
+You are not allowed to republish this mod. See [LICENSE](../LICENSE).

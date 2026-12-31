@@ -68,4 +68,5 @@
 
 ## 许可证
 
-[MIT](../LICENSE)
+禁止转载本模组，包括视频附件和整合包。详见 [LICENSE](../LICENSE)。
+插件使用了 REFramework 的插件 API 头文件，该文件仍适用其自身的 MIT 许可证，详见 [NOTICE.md](reframework/plugins_src/HunterSkinFix/reframework/NOTICE.md)。

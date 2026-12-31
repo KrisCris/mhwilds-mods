@@ -55,4 +55,4 @@ Ghaso. Rare Endemic Life is written from scratch and uses no code or data from i
 
 ## License
 
-[MIT](../LICENSE)
+You are not allowed to republish this mod. See [LICENSE](../LICENSE).

@@ -39,4 +39,4 @@
 
 ## 许可证
 
-[MIT](LICENSE)。[LuckyDog](LuckyDog/README.zh-CN.md) 除外，禁止转载。
+禁止转载这些模组，包括视频附件和整合包。详见 [LICENSE](LICENSE)。

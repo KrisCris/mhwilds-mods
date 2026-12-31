@@ -75,4 +75,4 @@ Each file starts with a description of what it changes and why.
 
 ## License
 
-[MIT](../LICENSE)
+You are not allowed to republish this mod. See [LICENSE](../LICENSE).

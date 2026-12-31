@@ -131,7 +131,9 @@ clean-up). The beta writes the result through its normal save path.
 
 ## License
 
-[MIT](../LICENSE). The helper plugin's save conversion is ported from
+You are not allowed to republish this mod. See [LICENSE](../LICENSE).
+
+The helper plugin's save conversion is ported from
 [MandarinJuice](https://github.com/mi5hmash/MandarinJuice) by Michał Gębicki (MIT License), and it
-uses REFramework's plugin API header (MIT License). See
+uses REFramework's plugin API header (MIT License). Both stay under their own license. See
 [NOTICE.md](reframework/plugins_src/BetaSaveImportHelper/NOTICE.md).
