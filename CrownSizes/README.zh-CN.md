@@ -6,7 +6,7 @@
 
 让《怪物猎人 荒野》的怪物和鱼以金冠尺寸出现：怪物可选大金冠或小金冠，鱼为大金冠。
 
-**下载：** [CrownSizes-v2.1.0.zip](https://github.com/KrisCris/mhwilds-mods/releases/tag/CrownSizes-v2.1.0)
+**下载：** [CrownSizes-v2.1.1.zip](https://github.com/KrisCris/mhwilds-mods/releases/tag/CrownSizes-v2.1.1)
 
 ## 功能
 
@@ -45,6 +45,7 @@
 
 ## 更新记录
 
+- **2.1.1：** 大金冠的鱼现在也更重，更容易刷新重量纪录。
 - **2.1.0：** 首个版本。
 
 ## 许可证

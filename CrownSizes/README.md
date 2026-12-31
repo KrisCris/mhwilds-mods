@@ -7,7 +7,7 @@
 Makes monsters and fish in Monster Hunter Wilds show up with crowns: large or small crowns for
 monsters, large crowns for fish.
 
-**Download:** [CrownSizes-v2.1.0.zip](https://github.com/KrisCris/mhwilds-mods/releases/tag/CrownSizes-v2.1.0)
+**Download:** [CrownSizes-v2.1.1.zip](https://github.com/KrisCris/mhwilds-mods/releases/tag/CrownSizes-v2.1.1)
 
 ## Features
 
@@ -51,6 +51,7 @@ Crown Sizes is written from scratch and uses no code from it.
 
 ## Changelog
 
+- **2.1.1:** large-crown fish are now heavy too, so they can beat your weight record.
 - **2.1.0:** first release.
 
 ## License
