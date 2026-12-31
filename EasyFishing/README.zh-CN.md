@@ -14,7 +14,7 @@
 - **鱼一碰饵就上钩**：不会只是试探，也不会游走。
 - **钓线不会断**：和大鱼拉扯时不用担心断线。
 - **瞬间钓起大鱼**：一收线，大鱼就到手。
-- **用网子也能抓大鱼**：捕获用网子也能抓到咬鱼、大珍鲈、大王旗鱼、贪吃金枪鱼和入道乌贼。
+- **用网子也能抓大鱼**：捕获用网子也能抓到咬鱼、大珍鲈、大王旗鱼、贪吃金枪鱼和入道乌贼。配合[火箭捕获网](https://www.nexusmods.com/monsterhunterwilds/mods/5827)，离岸边很远的也能抓到。
 
 ## 需要
 
@@ -38,7 +38,7 @@
 
 ## 致谢
 
-钓线不断和瞬间钓起大鱼的想法来自 Synthlight 的 [Easy Big Game](https://www.nexusmods.com/monsterhunterwilds/mods/199)。
+钓线不断和瞬间钓起大鱼参考了 Synthlight 的 [Easy Big Game](https://www.nexusmods.com/monsterhunterwilds/mods/199)。
 
 ## 更新记录
 

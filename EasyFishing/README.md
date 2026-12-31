@@ -16,7 +16,8 @@ breaks. Optionally, you can land big fish at once and catch them with the Captur
 - **Line never breaks** while you fight a big fish.
 - **Land big fish at once:** they are yours as soon as you reel in.
 - **Net catches big fish:** the Capture Net also takes Gajau, Great Trevally, Speartuna, Gastronome Tuna
-  and Goliath Squid.
+  and Goliath Squid. With [Rocket Net](https://www.nexusmods.com/monsterhunterwilds/mods/5827), you can also catch
+  them far from the bank.
 
 ## Requirements
 
@@ -41,7 +42,7 @@ the others work at once. Settings are saved in `reframework/data/EasyFishing.jso
 
 ## Credits
 
-The idea for the line and for landing big fish comes from
+The unbreakable line and landing big fish at once follow
 [Easy Big Game](https://www.nexusmods.com/monsterhunterwilds/mods/199) by Synthlight.
 
 ## Changelog
