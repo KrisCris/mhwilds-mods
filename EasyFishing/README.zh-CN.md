@@ -38,7 +38,7 @@
 
 ## 致谢
 
-钓线不断和瞬间钓起大鱼参考了 Synthlight 的 [Easy Big Game](https://www.nexusmods.com/monsterhunterwilds/mods/199)。
+“钓线不会断”的做法参考了 Synthlight 的 [Easy Big Game](https://www.nexusmods.com/monsterhunterwilds/mods/199)，“瞬间钓起大鱼”的想法也来自这个模组。
 
 ## 更新记录
 

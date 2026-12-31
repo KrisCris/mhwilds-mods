@@ -42,8 +42,9 @@ the others work at once. Settings are saved in `reframework/data/EasyFishing.jso
 
 ## Credits
 
-The unbreakable line and landing big fish at once follow
-[Easy Big Game](https://www.nexusmods.com/monsterhunterwilds/mods/199) by Synthlight.
+The unbreakable line is based on
+[Easy Big Game](https://www.nexusmods.com/monsterhunterwilds/mods/199) by Synthlight. The idea of
+landing big fish at once comes from there too.
 
 ## Changelog
 
