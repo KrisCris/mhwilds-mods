@@ -38,7 +38,6 @@ the others work at once. Settings are saved in `reframework/data/EasyFishing.jso
 ## Notes
 
 - You still set the hook yourself when a fish bites.
-- Not tested yet as a guest in another player's quest.
 
 ## Credits
 

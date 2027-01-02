@@ -29,10 +29,6 @@
 **刚装好时网子和平时一样，调了滑块才会变。** 滑块在 REFramework 菜单（默认按 **Insert**）→ **Script Generated UI** → **Rocket Net** 里。
 想让网子像火箭一样飞，就把速度调到 100 m/s，下坠调到 0%。按**重置**可以变回平时的网子。设置保存在 `reframework/data/RocketNet.json`。
 
-## 说明
-
-- 还没有在多人游戏里测试过。
-
 ## 更新记录
 
 - **1.0.0：** 首个版本。

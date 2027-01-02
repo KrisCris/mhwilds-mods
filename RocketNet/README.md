@@ -31,10 +31,6 @@ Copy the `reframework` folder from the zip into the game folder
 by default) → **Script Generated UI** → **Rocket Net**. For a real rocket, set the speed to 100 m/s and the drop
 to 0%. **Reset** brings the normal net back. Settings are saved in `reframework/data/RocketNet.json`.
 
-## Notes
-
-- Not tested yet in multiplayer.
-
 ## Changelog
 
 - **1.0.0:** first release.

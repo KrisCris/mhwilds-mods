@@ -37,7 +37,6 @@ saved in `reframework/data/LockOnSwitcher.json`.
 ## Notes
 
 - During quests, monsters that aren't targets only show up when they're close to you.
-- Not tested in multiplayer yet.
 
 ## Changelog
 

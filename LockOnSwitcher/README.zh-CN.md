@@ -32,7 +32,6 @@ REFramework 菜单（默认 **Insert** 键）→ **Script Generated UI** → **L
 ## 说明
 
 - 任务中，非目标怪物只在距离较近时显示。
-- 尚未测试多人联机。
 
 ## 更新记录
 
