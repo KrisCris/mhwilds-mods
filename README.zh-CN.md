@@ -15,6 +15,7 @@
 | [<img src="HunterSkinFix/images/cover.jpg" width="240" alt="猎人皮肤修复"><br>**猎人皮肤修复 Hunter Skin Fix**](HunterSkinFix/README.zh-CN.md) | 淡化猎人膝盖和手肘上的深色斑块，让皮肤更光滑，可以用滑块实时调整。NPC 也可以调整。 | [v2.1.0](https://github.com/KrisCris/mhwilds-mods/releases/tag/HunterSkinFix-v2.1.0) |
 | [<img src="EasyFishing/images/cover.jpg" width="240" alt="轻松钓鱼"><br>**轻松钓鱼 Easy Fishing**](EasyFishing/README.zh-CN.md) | 用什么拟饵都能吸引鱼，鱼一碰饵就上钩，钓线也不会断。还可以选择瞬间钓起大鱼，或用捕获用网子抓大鱼。 | [v1.0.0](https://github.com/KrisCris/mhwilds-mods/releases/tag/EasyFishing-v1.0.0) |
 | [<img src="RocketNet/images/cover.jpg" width="240" alt="火箭捕获网"><br>**火箭捕获网 Rocket Net**](RocketNet/README.zh-CN.md) | 让捕获用网子飞得又快又远。速度、滞空时间和下坠都可以用滑块调整。 | [v1.0.0](https://github.com/KrisCris/mhwilds-mods/releases/tag/RocketNet-v1.0.0) |
+| [<img src="LockOnSwitcher/images/cover.jpg" width="240" alt="锁定目标切换"><br>**锁定目标切换 Lock-On Switcher**](LockOnSwitcher/README.zh-CN.md) | 像旧作一样用 R3 切换锁定的怪物，并显示各怪物的图标和距离。 | [v1.0.0](https://github.com/KrisCris/mhwilds-mods/releases/tag/LockOnSwitcher-v1.0.0) |
 
 ## MHWilds Ascendance OBT 模组
 
